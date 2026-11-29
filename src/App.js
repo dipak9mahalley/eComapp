@@ -48,6 +48,9 @@ export default function App() {
         <h1 className="logo">Contact</h1>
         <h1 className="logo">Support</h1>
         <h1 className="logo">Orders</h1>
+        <h1 className="logo">Payment</h1>
+        <h1 className="logo">Partners</h1>
+        <h1 className="logo">Admin</h1>
         <button className="cart-btn" onClick={() => setIsCartOpen(!isCartOpen)}>
           Cart ({totalItems})
         </button>
