@@ -44,6 +44,14 @@ pipeline {
                 sh 'ls -lh build/'
             }
         }
+        
+        stage('Archive Production Build') {
+            steps {
+                echo 'Archiving React production build'
+                archiveArtifacts artifacts: 'build/**',
+                                 fingerprint: true
+            }
+        }
     }
 
     post {
