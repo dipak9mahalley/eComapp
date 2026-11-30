@@ -52,7 +52,7 @@ export default function App() {
         <h1 className="logo">Partners</h1>
         <h1 className="logo">Admin</h1>
         <button className="cart-btn" onClick={() => setIsCartOpen(!isCartOpen)}>
-          Dipak Cart ({totalItems})
+          Dipak Mahalley Cart ({totalItems})
         </button>
       </header>
 
@@ -85,7 +85,7 @@ export default function App() {
               <h3>{product.name}</h3>
               <p className="product-price">₹{product.price.toLocaleString()}</p>
               <button className="add-btn" onClick={() => addToCart(product)}>
-                Add to Dipak Cart
+                Add to Dipak Mahalley Cart
               </button>
             </div>
           </div>
